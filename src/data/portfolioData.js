@@ -139,8 +139,8 @@ export const portfolioData = {
         'Structured for clean presentation and easy online sharing.',
       ],
       tech: ['React.js', 'Tailwind CSS', 'JavaScript'],
-      liveUrl: 'https://vandu-12.github.io/portfolio/',
-      githubUrl: 'https://github.com/vandu-12/portfolio',
+      liveUrl: 'https://vandu-12.github.io/personal-portfolio/',
+      githubUrl: 'https://github.com/vandu-12/personal-portfolio',
     },
     {
       id: 'basic-calculator',

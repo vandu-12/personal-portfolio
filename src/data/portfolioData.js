@@ -93,8 +93,8 @@ export const portfolioData = {
     {
       id: 'shopeasy-ecommerce',
       title: 'E-Commerce Website (ShopEasy)',
-      period: 'Dec 2026 – Present',
-      status: 'In Progress',
+      period: 'Nov 2026 – Dec 2026',
+      status: 'Completed',
       category: 'React & Tailwind',
       featured: true,
       description:

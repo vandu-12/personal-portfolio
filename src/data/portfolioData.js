@@ -27,7 +27,7 @@ export const portfolioData = {
     linkedin: 'https://www.linkedin.com/in/vandana-webdev',
     // Stored in public/Vandana_Bharti_Resume.pdf (replace file anytime to update)
   resumeUrl: `${import.meta.env.BASE_URL}Updated_Resume_Vandana.pdf`,
-resumeFileName: "Updated_Resume_Vandana.pdf",
+resumeFileName: "updated_Resume_Vandana.pdf",
   },
 
   highlights: [

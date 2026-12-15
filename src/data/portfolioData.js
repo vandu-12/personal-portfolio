@@ -26,8 +26,8 @@ export const portfolioData = {
     github: 'https://github.com/vandu-12',
     linkedin: 'https://www.linkedin.com/in/vandana-webdev',
     // Stored in public/Vandana_Bharti_Resume.pdf (replace file anytime to update)
-  resumeUrl: `${import.meta.env.BASE_URL}Updated_Resume_Vandana.pdf`,
-resumeFileName: "updated_Resume_Vandana.pdf",
+resumeUrl: `${import.meta.env.BASE_URL}updated_Resume_Vandana.pdf.pdf`,
+resumeFileName: "updated_Resume_Vandana.pdf.pdf",
   },
 
   highlights: [

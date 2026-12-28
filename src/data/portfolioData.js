@@ -17,9 +17,9 @@ export const portfolioData = {
     cgpa: '7.32 / 10',
     location: 'Government Engineering College, Sheikhpura',
     heroSummary:
-      'I am a Computer Science Engineering undergraduate (2027 batch, CGPA 7.32) at Government Engineering College, Sheikhpura, with skills in HTML5, CSS3, JavaScript, React.js, Tailwind CSS, and responsive UI design — currently building EasySeva - Government Document Guide.',
+      'I am a Computer Science Engineering undergraduate (2027 batch, CGPA 7.32) at Government Engineering College, Sheikhpura, skilled in HTML5, CSS3, JavaScript (ES6+), React.js, Tailwind CSS, and responsive UI design — currently building EasySeva - Government Document Guide.',
     summary:
-      'I am Vandana Bharti, a Computer Science Engineering undergraduate (2027 batch, CGPA 7.32) at Government Engineering College, Sheikhpura, with skills in frontend development using HTML5, CSS3, JavaScript, React.js, Tailwind CSS, and responsive UI design. I have completed a 6-week Web Development Internship at InternPe, earned NPTEL Cloud Computing (Elite) certification, and am currently building EasySeva - Government Document Guide. Eager to start a career as a Frontend Developer and grow through real-world projects.',
+      'I am Vandana Bharti, a Computer Science Engineering undergraduate (2027 batch, CGPA 7.32) at Government Engineering College, Sheikhpura, skilled in frontend development using HTML5, CSS3, JavaScript (ES6+), React.js, Tailwind CSS, and responsive UI design. I completed a 6-week Web Development Internship at InternPe, am certified in NPTEL Cloud Computing (Elite), and am currently building EasySeva - Government Document Guide. Eager to start a career as a Frontend Developer and grow through real-world projects.',
     email: 'iamvandanabharti@gmail.com',
     phone: '+91-8757176521',
     phoneHref: 'tel:+918757176521',
@@ -53,7 +53,7 @@ export const portfolioData = {
     {
       title: 'Backend Basics',
       category: 'Server',
-      items: ['Node.js'],
+      items: ['Node.js', 'Express.js'],
     },
     {
       title: 'Database',
@@ -63,7 +63,7 @@ export const portfolioData = {
     {
       title: 'API & Integration',
       category: 'Integrations',
-      items: ['REST API', 'Fetch API', 'AI Chatbot'],
+      items: ['REST API', 'Fetch API', 'Gemini API (AI Chatbot)'],
     },
     {
       title: 'Tools & Deployment',
@@ -73,7 +73,7 @@ export const portfolioData = {
     {
       title: 'Programming Languages',
       category: 'Code',
-      items: ['Java', 'JavaScript', 'C'],
+      items: ['Java', 'JavaScript (ES6+)', 'C'],
     },
     {
       title: 'Core Computer Science',
@@ -96,14 +96,14 @@ export const portfolioData = {
       mode: 'Remote',
       period: 'Mar 2026 – May 2026',
       points: [
-        'Completed a 6-week internship covering HTML5, CSS3, and JavaScript, working through real frontend development workflows; received an internship certificate.',
-        'Built an Image Gallery and Digital Calculator during the internship, gaining hands-on practical experience in DOM manipulation, event handling, and responsive UI layouts.',
+        'Completed a 6-week internship covering HTML5, CSS3, and JavaScript, delivering structured frontend workflow tasks and earning an internship certificate.',
+        'Built My Image Gallery and Digital Calculator during the internship, gaining hands-on practical experience in DOM manipulation, event handling, and responsive UI layouts.',
       ],
       tags: [
         'HTML5',
         'CSS3',
         'JavaScript',
-        'Image Gallery',
+        'My Image Gallery',
         'Digital Calculator',
       ],
     },

@@ -4,7 +4,7 @@ import { portfolioData } from '../data/portfolioData';
 import { isValidLink, normalizeUrl } from '../utils/links';
 import { SectionHeading } from './SectionHeading';
 
-const FILTERS = ['All', 'React & Tailwind', 'HTML / CSS / JS'];
+const FILTERS = ['All', 'Full-Stack & AI', 'React & Tailwind', 'HTML / CSS / JS'];
 
 export function Projects() {
   const [activeFilter, setActiveFilter] = useState('All');
@@ -21,15 +21,15 @@ export function Projects() {
       id="projects"
       className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8"
     >
-      <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+      <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
         <SectionHeading
           eyebrow="Projects"
           title="Selected work & builds"
-          description="Web applications and frontend builds crafted with React.js, Tailwind CSS, HTML5, CSS3, and JavaScript."
+          description="Full-stack, AI-powered, and frontend web applications built with React.js, Node.js, Tailwind CSS, HTML5, CSS3, and JavaScript."
         />
 
         <div
-          className="mb-10 inline-flex flex-wrap gap-1.5 rounded-xl border border-slate-200 bg-white p-1 dark:border-slate-800 dark:bg-slate-900"
+          className="mb-10 inline-flex shrink-0 flex-wrap gap-1.5 self-start rounded-xl border border-slate-200 bg-white p-1 sm:flex-nowrap lg:self-auto dark:border-slate-800 dark:bg-slate-900"
           role="tablist"
           aria-label="Filter projects by stack"
         >
@@ -42,7 +42,7 @@ export function Projects() {
                 role="tab"
                 aria-selected={active}
                 onClick={() => setActiveFilter(filter)}
-                className={`rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors ${
+                className={`whitespace-nowrap rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors ${
                   active
                     ? 'bg-brand-600 text-white shadow-sm'
                     : 'text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white'

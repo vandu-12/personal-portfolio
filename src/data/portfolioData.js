@@ -202,6 +202,40 @@ export const portfolioData = {
       liveUrl: 'https://vandu-12.github.io/Music-MP3-Player/',
       githubUrl: 'https://github.com/vandu-12/Music-MP3-Player',
     },
+    {
+      id: 'digital-calculator',
+      title: 'Digital Calculator',
+      period: 'Mar 2026 – May 2026',
+      status: 'Completed',
+      category: 'HTML / CSS / JS',
+      featured: false,
+      description:
+        'A responsive Digital Calculator built during the InternPe internship to perform arithmetic operations with AC clear, DEL backspace, and percentage controls.',
+      highlights: [
+        'Built using HTML5, CSS3, and JavaScript with clean DOM manipulation and event handling.',
+        'Features a user-friendly keypad layout for addition, subtraction, multiplication, division, and percentage.',
+      ],
+      tech: ['HTML5', 'CSS3', 'JavaScript', 'DOM Manipulation'],
+      liveUrl: 'https://vandu-12.github.io/Digital-Calculator/',
+      githubUrl: 'https://github.com/vandu-12/Digital-Calculator',
+    },
+    {
+      id: 'my-image-gallery',
+      title: 'My Image Gallery',
+      period: 'Mar 2026 – May 2026',
+      status: 'Completed',
+      category: 'HTML / CSS / JS',
+      featured: false,
+      description:
+        'A responsive Image Gallery web app featuring category filtering, live image search, modal preview, and image download support.',
+      highlights: [
+        'Built with HTML5, CSS3, and JavaScript using responsive CSS Grid and Flexbox layouts.',
+        'Supports instant search and category filters (Nature, Mountains, Travel, Web Dev, and more).',
+      ],
+      tech: ['HTML5', 'CSS3', 'JavaScript', 'CSS Grid & Flexbox'],
+      liveUrl: 'https://vandu-12.github.io/Image-Gallery/',
+      githubUrl: 'https://github.com/vandu-12/Image-Gallery',
+    },
   ],
 
   education: [
